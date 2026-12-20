@@ -1,15 +1,63 @@
 // 自动生成，请勿手动修改
-// 生成时间: 2026-12-19 05:37:49
+// 生成时间: 2026-12-20 05:31:15
 
 const ANNOUNCEMENTS_DATA = {
-  "lastUpdate": "2026-12-19 05:37:49",
-  "total": 13,
+  "lastUpdate": "2026-12-20 05:31:15",
+  "total": 21,
   "items": [
     {
       "title": "关于防范以国航名义进行招聘诈骗的温馨提示！",
       "source": "国航招聘",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "url": "https://zhaopin.airchina.com.cn/notice/2025/11/185494.shtml"
+    },
+    {
+      "title": "中化学校招在招岗位 · 国际商务专员(000967)",
+      "source": "中化学国际",
+      "date": "2026-12-20",
+      "url": "https://cncec.iguopin.com/job"
+    },
+    {
+      "title": "中化学校招在招岗位 · 费用控制工程师(000969)",
+      "source": "中化学国际",
+      "date": "2026-12-20",
+      "url": "https://cncec.iguopin.com/job"
+    },
+    {
+      "title": "中化学校招在招岗位 · 施工工程师(000968)",
+      "source": "中化学国际",
+      "date": "2026-12-20",
+      "url": "https://cncec.iguopin.com/job"
+    },
+    {
+      "title": "中化学校招在招岗位 · 收入成本管理岗(000739)",
+      "source": "中化学国际",
+      "date": "2026-12-20",
+      "url": "https://cncec.iguopin.com/job"
+    },
+    {
+      "title": "中化学校招在招岗位 · 战略规划管理岗(000738)",
+      "source": "中化学国际",
+      "date": "2026-12-20",
+      "url": "https://cncec.iguopin.com/job"
+    },
+    {
+      "title": "中化学校招在招岗位 · 施工计划工程师(000709)",
+      "source": "中化学国际",
+      "date": "2026-12-20",
+      "url": "https://cncec.iguopin.com/job"
+    },
+    {
+      "title": "中化学校招在招岗位 · 安全管理工程师(000733)",
+      "source": "中化学国际",
+      "date": "2026-12-20",
+      "url": "https://cncec.iguopin.com/job"
+    },
+    {
+      "title": "中化学校招在招岗位 · 质量管理工程师(000717)",
+      "source": "中化学国际",
+      "date": "2026-12-20",
+      "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "国航股份浙江分公司2026年特种车司机岗位招聘简章",
