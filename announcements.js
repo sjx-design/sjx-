@@ -1,62 +1,62 @@
 // 自动生成，请勿手动修改
-// 生成时间: 2026-12-20 05:31:15
+// 生成时间: 2026-12-21 06:03:42
 
 const ANNOUNCEMENTS_DATA = {
-  "lastUpdate": "2026-12-20 05:31:15",
+  "lastUpdate": "2026-12-21 06:03:42",
   "total": 21,
   "items": [
     {
       "title": "关于防范以国航名义进行招聘诈骗的温馨提示！",
       "source": "国航招聘",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://zhaopin.airchina.com.cn/notice/2025/11/185494.shtml"
     },
     {
       "title": "中化学校招在招岗位 · 国际商务专员(000967)",
       "source": "中化学国际",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 费用控制工程师(000969)",
       "source": "中化学国际",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 施工工程师(000968)",
       "source": "中化学国际",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 收入成本管理岗(000739)",
       "source": "中化学国际",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 战略规划管理岗(000738)",
       "source": "中化学国际",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 施工计划工程师(000709)",
       "source": "中化学国际",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 安全管理工程师(000733)",
       "source": "中化学国际",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 质量管理工程师(000717)",
       "source": "中化学国际",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://cncec.iguopin.com/job"
     },
     {
@@ -78,16 +78,16 @@ const ANNOUNCEMENTS_DATA = {
       "url": "https://zhaopin.airchina.com.cn/recruitment/infomation/12/185900.shtml"
     },
     {
-      "title": "国航股份商务委员会2026年国（境）内营业部就业见习岗位招聘简章",
-      "source": "国航招聘",
-      "date": "2026-12-03",
-      "url": "https://zhaopin.airchina.com.cn/recruitment/infomation/12/185892.shtml"
-    },
-    {
       "title": "中国国际航空股份有限公司2027年度招收高中飞行学生简章（四川省）",
       "source": "国航招聘",
       "date": "2026-12-01",
       "url": "https://zhaopin.airchina.com.cn/recruitment/infomation/12/185887.shtml"
+    },
+    {
+      "title": "中航集团（国航股份）信息管理部2026年市场化人才招聘简章",
+      "source": "国航招聘",
+      "date": "2026-12-01",
+      "url": "https://zhaopin.airchina.com.cn/recruitment/infomation/12/185882.shtml"
     },
     {
       "title": "中国进出口银行2027年校园招聘公告2026-10-30",
