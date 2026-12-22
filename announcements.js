@@ -1,62 +1,116 @@
 // 自动生成，请勿手动修改
-// 生成时间: 2026-12-21 06:03:42
+// 生成时间: 2026-12-22 06:57:02
 
 const ANNOUNCEMENTS_DATA = {
-  "lastUpdate": "2026-12-21 06:03:42",
-  "total": 21,
+  "lastUpdate": "2026-12-22 06:57:02",
+  "total": 30,
   "items": [
     {
       "title": "关于防范以国航名义进行招聘诈骗的温馨提示！",
       "source": "国航招聘",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://zhaopin.airchina.com.cn/notice/2025/11/185494.shtml"
+    },
+    {
+      "title": "国航股份商务委员会2026年市场化人才招聘结果公示",
+      "source": "国航招聘",
+      "date": "2026-12-22",
+      "url": "https://zhaopin.airchina.com.cn/social/announcement/2026/12/185912.shtml"
+    },
+    {
+      "title": "中信校招在招职位（共165个）· 《财经》杂志整合营销专员",
+      "source": "中信集团",
+      "date": "2026-12-22",
+      "url": "https://job.citic.com/recruit#/index"
+    },
+    {
+      "title": "中信校招在招职位（共165个）· 《财经网》汽车视频编辑/运营",
+      "source": "中信集团",
+      "date": "2026-12-22",
+      "url": "https://job.citic.com/recruit#/index"
+    },
+    {
+      "title": "中信校招在招职位（共165个）· 《财经网》汽车文字记者/编辑",
+      "source": "中信集团",
+      "date": "2026-12-22",
+      "url": "https://job.citic.com/recruit#/index"
+    },
+    {
+      "title": "中信校招在招职位（共165个）· 《财经》杂志编辑部资本证券组研究员",
+      "source": "中信集团",
+      "date": "2026-12-22",
+      "url": "https://job.citic.com/recruit#/index"
+    },
+    {
+      "title": "中信校招在招职位（共165个）· 《财经》杂志编辑部编委会助理",
+      "source": "中信集团",
+      "date": "2026-12-22",
+      "url": "https://job.citic.com/recruit#/index"
+    },
+    {
+      "title": "中信校招在招职位（共165个）· 研发实习生",
+      "source": "中信集团",
+      "date": "2026-12-22",
+      "url": "https://job.citic.com/recruit#/index"
+    },
+    {
+      "title": "中信校招在招职位（共165个）· 职能部门实习生",
+      "source": "中信集团",
+      "date": "2026-12-22",
+      "url": "https://job.citic.com/recruit#/index"
+    },
+    {
+      "title": "中信校招在招职位（共165个）· 电气设计",
+      "source": "中信集团",
+      "date": "2026-12-22",
+      "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中化学校招在招岗位 · 国际商务专员(000967)",
       "source": "中化学国际",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 费用控制工程师(000969)",
       "source": "中化学国际",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 施工工程师(000968)",
       "source": "中化学国际",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 收入成本管理岗(000739)",
       "source": "中化学国际",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 战略规划管理岗(000738)",
       "source": "中化学国际",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 施工计划工程师(000709)",
       "source": "中化学国际",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 安全管理工程师(000733)",
       "source": "中化学国际",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 质量管理工程师(000717)",
       "source": "中化学国际",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://cncec.iguopin.com/job"
     },
     {
