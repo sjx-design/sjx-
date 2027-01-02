@@ -1,110 +1,110 @@
 // 自动生成，请勿手动修改
-// 生成时间: 2027-01-01 07:29:01
+// 生成时间: 2027-01-02 06:56:56
 
 const ANNOUNCEMENTS_DATA = {
-  "lastUpdate": "2027-01-01 07:29:01",
+  "lastUpdate": "2027-01-02 06:56:56",
   "total": 23,
   "items": [
     {
       "title": "关于防范以国航名义进行招聘诈骗的温馨提示！",
       "source": "国航招聘",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://zhaopin.airchina.com.cn/notice/2025/11/185494.shtml"
     },
     {
       "title": "中信校招在招职位（共163个）· 《财经网》汽车视频编辑/运营",
       "source": "中信集团",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中信校招在招职位（共163个）· 《财经网》汽车文字记者/编辑",
       "source": "中信集团",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中信校招在招职位（共163个）· 《财经》杂志编辑部资本证券组研究员",
       "source": "中信集团",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中信校招在招职位（共163个）· 《财经》杂志编辑部编委会助理",
       "source": "中信集团",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中信校招在招职位（共163个）· 研发实习生",
       "source": "中信集团",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中信校招在招职位（共163个）· 职能部门实习生",
       "source": "中信集团",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中信校招在招职位（共163个）· 电气设计",
       "source": "中信集团",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中信校招在招职位（共163个）· 液压设计",
       "source": "中信集团",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://job.citic.com/recruit#/index"
     },
     {
       "title": "中化学校招在招岗位 · 仓储工程师(000715)",
       "source": "中化学国际",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 国际业务部商务经理(000743)",
       "source": "中化学国际",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 防腐保温管理（校招-海外岗）",
       "source": "中化学国际",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 电气技术（校招-海外岗）",
       "source": "中化学国际",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 物资管理（校招-海外岗）",
       "source": "中化学国际",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 财务管理（校招-海外岗）",
       "source": "中化学国际",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 计划管理（校招-海外岗）",
       "source": "中化学国际",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://cncec.iguopin.com/job"
     },
     {
       "title": "中化学校招在招岗位 · 土建技术（校招-海外岗）",
       "source": "中化学国际",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "url": "https://cncec.iguopin.com/job"
     },
     {
